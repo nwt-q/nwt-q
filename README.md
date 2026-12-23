@@ -105,18 +105,19 @@ You are my ![](https://komarev.com/ghpvc/?username=nwt-q&color=green) th visitor
 <!-- programming tool icon 编程工具图标 -->
 <img src="https://skillicons.dev/icons?i=ps,ai,pr,c,cpp,cs,ts,discord,twitter,mongodb,instagram,idea,git" /><br>
 
-<!-- svg -->
-<img src="https://techstack-generator.vercel.app/kubernetes-icon.svg" alt="icon" width="65" style="width: 65px; height: 65px; margin-right: 50px; margin-bottom: 0px;" />
-<img src="https://techstack-generator.vercel.app/js-icon.svg" alt="icon" width="65" style="width: 65px; height: 65px; margin-right: 50px; margin-bottom: 0px;" />
-<img src="https://techstack-generator.vercel.app/mysql-icon.svg" alt="icon" width="65" style="width: 65px; height: 65px; margin-right: 50px; margin-bottom: 0px;" />
-<img src="https://techstack-generator.vercel.app/webpack-icon.svg" alt="icon" width="65" style="width: 65px; height: 65px; margin-right: 0px; margin-bottom: 0px;" />
-<img src="https://techstack-generator.vercel.app/docker-icon.svg" alt="icon" width="65" style="width: 65px; height: 65px; margin-right: 50px; margin-bottom: 0px;" /> 
-<img src="https://techstack-generator.vercel.app/redux-icon.svg" alt="icon" width="65" style="width: 65px; height: 65px; margin-right: 0px; margin-bottom: 0px;" />
-<img src="https://techstack-generator.vercel.app/java-icon.svg" alt="icon" width="65" style="width: 65px; height: 65px; margin-right: 0px; margin-bottom: 0px;" />
-<img src="https://techstack-generator.vercel.app/eslint-icon.svg" alt="icon" width="65" style="width: 65px; height: 65px; margin-right: 0px; margin-bottom: 0px;" />
-<img src="https://techstack-generator.vercel.app/aws-icon.svg" alt="icon" width="65" style="width: 65px; height: 65px; margin-right: 50px; margin-bottom: 0px;" />
-<img src="https://techstack-generator.vercel.app/ts-icon.svg" alt="icon" width="65" style="width: 65px; height: 65px; margin-right: 50px; margin-bottom: 0px;" />
-<img src="https://techstack-generator.vercel.app/nginx-icon.svg" alt="icon" width="65" style="width: 65px; height: 65px; margin-right: 50px; margin-bottom: 0px;" />
+<!-- Tech Stack Icons -->
+<img src="https://skillicons.dev/icons?i=kubernetes" alt="Kubernetes" width="65" style="width:65px;height:65px;margin-right:50px;margin-bottom:0px;" />
+<img src="https://skillicons.dev/icons?i=js" alt="JavaScript" width="65" style="width:65px;height:65px;margin-right:50px;margin-bottom:0px;" />
+<img src="https://skillicons.dev/icons?i=mysql" alt="MySQL" width="65" style="width:65px;height:65px;margin-right:50px;margin-bottom:0px;" />
+<img src="https://skillicons.dev/icons?i=webpack" alt="Webpack" width="65" style="width:65px;height:65px;margin-right:0px;margin-bottom:0px;" />
+<img src="https://skillicons.dev/icons?i=docker" alt="Docker" width="65" style="width:65px;height:65px;margin-right:50px;margin-bottom:0px;" />
+<img src="https://skillicons.dev/icons?i=redux" alt="Redux" width="65" style="width:65px;height:65px;margin-right:0px;margin-bottom:0px;" />
+<img src="https://skillicons.dev/icons?i=java" alt="Java" width="65" style="width:65px;height:65px;margin-right:0px;margin-bottom:0px;" />
+<img src="https://cdn.jsdelivr.net/gh/callback-io/allogo@main/public/logos/eslint/icon.svg" alt="ESLint" width="65" style="width:65px;height:65px;margin-right:0px;margin-bottom:0px;" />
+<img src="https://skillicons.dev/icons?i=aws" alt="AWS" width="65" style="width:65px;height:65px;margin-right:50px;margin-bottom:0px;" />
+<img src="https://skillicons.dev/icons?i=ts" alt="TypeScript" width="65" style="width:65px;height:65px;margin-right:50px;margin-bottom:0px;" />
+<img src="https://skillicons.dev/icons?i=nginx" alt="Nginx" width="65" style="width:65px;height:65px;margin-right:50px;margin-bottom:0px;" />
+
 <br>
 <table><tr>
 <td><img height="100" width="100" src="https://cdn.jsdelivr.net/gh/sun0225SUN/sun0225SUN/assets/images/html.webp" /></td>
@@ -134,15 +135,6 @@ You are my ![](https://komarev.com/ghpvc/?username=nwt-q&color=green) th visitor
 ---
 
 ### About My Github
-<div align="center">
-    <!-- 第三个图片 -->
-    <tr>
-      <td colspan="2" align="center">
-        <img height="220" src="https://github-readme-activity-graph.vercel.app/graph?username=nwt-q&theme=github-compact&hide_border=true&area=true" />
-      </td>
-    </tr>
-  </table>
-</div>
 
 
 <img width="200%" src="https://cdn.jsdelivr.net/gh/sun0225SUN/sun0225SUN/assets/images/hr.gif" />
